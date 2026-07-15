@@ -1,2 +1,4 @@
-# c--data_structure-learning
-数据结构（C++）
+# c--data\_structure-learning
+
+这是便便洞的数据结构（C++）学习之旅
+
